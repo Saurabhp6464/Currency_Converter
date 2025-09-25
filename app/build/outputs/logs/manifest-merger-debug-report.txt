@@ -1,0 +1,303 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:2:1-10:12
+INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:2:1-10:12
+INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:2:1-10:12
+INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\79cd5c4025ef520c09d0c9ad460f1b2c\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\45d551e5338a13f9182b7eb304e3f0b9\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\731d33aac59b1c4324783304472734a3\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d44e00114034b6aac3be6f697b6e0554\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fd621f508f2d2e61b21eaca6f6cbc9ba\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d7321f0788cdb65449910bb11a4ec6ec\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6cbf16bfee796cae41bd6750569e937a\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\4f1508051c6324a4463fa4f001bdd220\transformed\jetified-activity-1.9.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\9a3df1aaaa179b0a35dc1082d49ccd36\transformed\jetified-activity-ktx-1.9.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a347565d75ca13875104437616724f90\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\44f86c97796dc68065a89d3ca0abad89\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\b5c94526f2b44fdfe1ba478691a53200\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fd8a2b5226097a93819fd551b93a4161\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3013d0136bf464e1889addaadffce44d\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\050d7339a4dc01ec780110f46ff219cf\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\efcecec68f887af8a8c2dd10423700bb\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\64a9e3734cd7cdcdc2914a334c41ec38\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\4f903832e0fbb42345676fe4c459b264\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5bed69b42e70fc8995b655fa886a72a6\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\bfe82631ed24a5366c4e950fc1f66883\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\333c77a8ba546ed98ae41eb934b0722f\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\c81308a53f0ac232f5b4175a563561e8\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\f83e066a70912f598903bb16e8e756c5\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d02004c96967838863efde717d1e956a\transformed\jetified-lifecycle-livedata-core-ktx-2.8.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\babe69fa4a2327cd37f89bf68ce753f7\transformed\lifecycle-viewmodel-2.8.4\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3150dd84c93b48003533ee4135ec1ee9\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\8284f6a861cbf51c6f6804d00c6499b4\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d799e632696f6a2bcd949903a8e26139\transformed\lifecycle-livedata-2.8.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\940815be55ff81002425f2f6ab8267a4\transformed\jetified-lifecycle-viewmodel-ktx-2.8.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\384bcb09329e1be8c98c223180bb70d6\transformed\lifecycle-livedata-core-2.8.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\bfd42fcb145c82a299c13ad5fa4d8f19\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\603037c176d2e31f5c83ab5cfd499cec\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6e698a1f193335252c4713d23849d011\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6910d47dae2b790e12ffad36c587e582\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3c1e4a89fddb07ae84dfcde43b1b389d\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\db64f2ad19a504aae1f76e07de1e7f49\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\71d47b3d4695367c4d7b5bc83fa13dae\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a9d83fec2339f3e5e8fb68d60cc456d2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a0b8830d68bf8a3dedf941bee5f6760c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\48dd5e36793ac84aae90777c0029e3e0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\9a54b2131ee3c5411944ec7bfbe0eb3e\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\b89b922cf5789b58a7c4f45bce3a3b6a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\84e00efcae57a53ffc9449834eda4761\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\ceb3b6a17c36adc857f1e677b2e1ac38\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:3:3-64
+	android:name
+		ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:3:20-62
+application
+ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:4:3-9:17
+INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:4:3-9:17
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\79cd5c4025ef520c09d0c9ad460f1b2c\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\79cd5c4025ef520c09d0c9ad460f1b2c\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\45d551e5338a13f9182b7eb304e3f0b9\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\45d551e5338a13f9182b7eb304e3f0b9\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a9d83fec2339f3e5e8fb68d60cc456d2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a9d83fec2339f3e5e8fb68d60cc456d2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a0b8830d68bf8a3dedf941bee5f6760c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a0b8830d68bf8a3dedf941bee5f6760c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:4:16-48
+	android:theme
+		ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:4:49-81
+activity#com.saurabhpatel.currencyconverter.MainActivity
+ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:5:5-8:16
+	android:exported
+		ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:6:9-32
+	android:name
+		ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:5:15-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:7:7-148
+action#android.intent.action.MAIN
+ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:7:22-73
+	android:name
+		ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:7:30-71
+category#android.intent.category.LAUNCHER
+ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:7:73-132
+	android:name
+		ADDED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml:7:83-130
+uses-sdk
+INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml
+INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\79cd5c4025ef520c09d0c9ad460f1b2c\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\79cd5c4025ef520c09d0c9ad460f1b2c\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\45d551e5338a13f9182b7eb304e3f0b9\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\45d551e5338a13f9182b7eb304e3f0b9\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\731d33aac59b1c4324783304472734a3\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\731d33aac59b1c4324783304472734a3\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d44e00114034b6aac3be6f697b6e0554\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d44e00114034b6aac3be6f697b6e0554\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fd621f508f2d2e61b21eaca6f6cbc9ba\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fd621f508f2d2e61b21eaca6f6cbc9ba\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d7321f0788cdb65449910bb11a4ec6ec\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d7321f0788cdb65449910bb11a4ec6ec\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6cbf16bfee796cae41bd6750569e937a\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6cbf16bfee796cae41bd6750569e937a\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\4f1508051c6324a4463fa4f001bdd220\transformed\jetified-activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\4f1508051c6324a4463fa4f001bdd220\transformed\jetified-activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\9a3df1aaaa179b0a35dc1082d49ccd36\transformed\jetified-activity-ktx-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\9a3df1aaaa179b0a35dc1082d49ccd36\transformed\jetified-activity-ktx-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a347565d75ca13875104437616724f90\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a347565d75ca13875104437616724f90\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\44f86c97796dc68065a89d3ca0abad89\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\44f86c97796dc68065a89d3ca0abad89\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\b5c94526f2b44fdfe1ba478691a53200\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\b5c94526f2b44fdfe1ba478691a53200\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fd8a2b5226097a93819fd551b93a4161\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fd8a2b5226097a93819fd551b93a4161\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3013d0136bf464e1889addaadffce44d\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3013d0136bf464e1889addaadffce44d\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\050d7339a4dc01ec780110f46ff219cf\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\050d7339a4dc01ec780110f46ff219cf\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\efcecec68f887af8a8c2dd10423700bb\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\efcecec68f887af8a8c2dd10423700bb\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\64a9e3734cd7cdcdc2914a334c41ec38\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\64a9e3734cd7cdcdc2914a334c41ec38\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\4f903832e0fbb42345676fe4c459b264\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\4f903832e0fbb42345676fe4c459b264\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5bed69b42e70fc8995b655fa886a72a6\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5bed69b42e70fc8995b655fa886a72a6\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\bfe82631ed24a5366c4e950fc1f66883\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\bfe82631ed24a5366c4e950fc1f66883\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\333c77a8ba546ed98ae41eb934b0722f\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\333c77a8ba546ed98ae41eb934b0722f\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\c81308a53f0ac232f5b4175a563561e8\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\c81308a53f0ac232f5b4175a563561e8\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\f83e066a70912f598903bb16e8e756c5\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\f83e066a70912f598903bb16e8e756c5\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d02004c96967838863efde717d1e956a\transformed\jetified-lifecycle-livedata-core-ktx-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d02004c96967838863efde717d1e956a\transformed\jetified-lifecycle-livedata-core-ktx-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\babe69fa4a2327cd37f89bf68ce753f7\transformed\lifecycle-viewmodel-2.8.4\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\babe69fa4a2327cd37f89bf68ce753f7\transformed\lifecycle-viewmodel-2.8.4\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3150dd84c93b48003533ee4135ec1ee9\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3150dd84c93b48003533ee4135ec1ee9\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\8284f6a861cbf51c6f6804d00c6499b4\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\8284f6a861cbf51c6f6804d00c6499b4\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d799e632696f6a2bcd949903a8e26139\transformed\lifecycle-livedata-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\d799e632696f6a2bcd949903a8e26139\transformed\lifecycle-livedata-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\940815be55ff81002425f2f6ab8267a4\transformed\jetified-lifecycle-viewmodel-ktx-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\940815be55ff81002425f2f6ab8267a4\transformed\jetified-lifecycle-viewmodel-ktx-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\384bcb09329e1be8c98c223180bb70d6\transformed\lifecycle-livedata-core-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\384bcb09329e1be8c98c223180bb70d6\transformed\lifecycle-livedata-core-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\bfd42fcb145c82a299c13ad5fa4d8f19\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\bfd42fcb145c82a299c13ad5fa4d8f19\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\603037c176d2e31f5c83ab5cfd499cec\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\603037c176d2e31f5c83ab5cfd499cec\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6e698a1f193335252c4713d23849d011\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6e698a1f193335252c4713d23849d011\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6910d47dae2b790e12ffad36c587e582\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\6910d47dae2b790e12ffad36c587e582\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3c1e4a89fddb07ae84dfcde43b1b389d\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\3c1e4a89fddb07ae84dfcde43b1b389d\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\db64f2ad19a504aae1f76e07de1e7f49\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\db64f2ad19a504aae1f76e07de1e7f49\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\71d47b3d4695367c4d7b5bc83fa13dae\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\71d47b3d4695367c4d7b5bc83fa13dae\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a9d83fec2339f3e5e8fb68d60cc456d2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a9d83fec2339f3e5e8fb68d60cc456d2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a0b8830d68bf8a3dedf941bee5f6760c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a0b8830d68bf8a3dedf941bee5f6760c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\48dd5e36793ac84aae90777c0029e3e0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\48dd5e36793ac84aae90777c0029e3e0\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\9a54b2131ee3c5411944ec7bfbe0eb3e\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\9a54b2131ee3c5411944ec7bfbe0eb3e\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\b89b922cf5789b58a7c4f45bce3a3b6a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\b89b922cf5789b58a7c4f45bce3a3b6a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\84e00efcae57a53ffc9449834eda4761\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\84e00efcae57a53ffc9449834eda4761\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\ceb3b6a17c36adc857f1e677b2e1ac38\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\ceb3b6a17c36adc857f1e677b2e1ac38\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Android project 2025\Saurabh_CurrencyConverter\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a0b8830d68bf8a3dedf941bee5f6760c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\a0b8830d68bf8a3dedf941bee5f6760c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\fcbd9bce4d81d7fcc5aaf8dd53efa576\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.saurabhpatel.currencyconverter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.saurabhpatel.currencyconverter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\5e7122a8f5112927901644f7088fc24f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\28cc468ad699e0d5452dd38540175eca\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Saura\.gradle\caches\9.0-milestone-1\transforms\312c7a149e0b82c8b6e3604c34817f4b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
